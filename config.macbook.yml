@@ -1,7 +1,7 @@
 ---
 configure_dotfiles: true
 configure_nvm: true
-nvm_node_version: "22"
+nvm_node_version: "26"
 configure_terminal: false
 configure_osx: true
 configure_agents: true
@@ -42,8 +42,8 @@ dockitems_persist:
   - name: Notes
     path: "/Applications/Notes.app/"
     pos: 6
-  - name: Brave Browser
-    path: "/Applications/Brave Browser.app/"
+  - name: Ardia
+    path: "/Applications/Ardia.app/"
     pos: 7
   - name: Herdr
     path: "/Applications/Herdr.app/"
@@ -101,25 +101,24 @@ homebrew_installed_packages:
   - yt-dlp
   - zoxide
 
-homebrew_taps: []
+homebrew_taps:
+  - bbastia/tap
 
 homebrew_cask_appdir: /Applications
 homebrew_cask_apps:
-  - aldente
   - anki
+  - aldente
+  - ardia
   - bitwarden
-  - brave-browser
   - claude
-  - expo-orbit
   - flux-app
   - gcloud-cli
   - ghostty
-  - google-chrome
   - herdr-app
   - jordanbaird-ice
   - keka
   - obsidian
-  - orbstack
+  - bbastia/tap/quotabar
   - raycast
   - rectangle
   - visual-studio-code
@@ -130,11 +129,6 @@ homebrew_cask_apps:
 mas_installed_apps:
   - { id: 1365531024, name: "1Blocker" }
   # - { id: 524141863, name: "Jump Desktop" } # on secondary account
-  - { id: 361285480, name: "Keynote" }
-  - { id: 361304891, name: "Numbers" }
-  - { id: 361309726, name: "Pages" }
-  - { id: 1450874784, name: "Transporter" }
-  - { id: 497799835, name: "Xcode" }
 mas_email: ""
 mas_password: ""
 

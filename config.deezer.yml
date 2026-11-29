@@ -1,7 +1,7 @@
 ---
 configure_dotfiles: true
 configure_nvm: true
-nvm_node_version: "22"
+nvm_node_version: "26"
 configure_terminal: false
 configure_osx: true
 configure_agents: true
@@ -99,15 +99,17 @@ homebrew_installed_packages:
   - yt-dlp
   - zoxide
 
-homebrew_taps: []
+homebrew_taps:
+  - bbastia/tap
 
 homebrew_cask_appdir: /Applications
 homebrew_cask_apps:
-  - anki
   - aldente
+  - anki
+  - ardia
   - bitwarden
-  - brave-browser
   - claude
+  - cyberduck
   - figma
   - flux-app
   - gcloud-cli
@@ -117,6 +119,7 @@ homebrew_cask_apps:
   - keka
   - obsidian
   - orbstack
+  - bbastia/tap/quotabar
   - raycast
   - rectangle
   - visual-studio-code

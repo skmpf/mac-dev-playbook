@@ -1,7 +1,7 @@
 ---
 configure_dotfiles: true
 configure_nvm: true
-nvm_node_version: "22"
+nvm_node_version: "26"
 configure_terminal: false
 configure_osx: true
 configure_agents: true
@@ -33,8 +33,8 @@ dockitems_persist:
   - name: Safari
     path: "/Applications/Safari.app/"
     pos: 3
-  - name: Brave Browser
-    path: "/Applications/Brave Browser.app/"
+  - name: Ardia
+    path: "/Applications/Ardia.app/"
     pos: 4
   - name: Herdr
     path: "/Applications/Herdr.app/"
@@ -92,13 +92,14 @@ homebrew_installed_packages:
   - yt-dlp
   - zoxide
 
-homebrew_taps: []
+homebrew_taps:
+  - bbastia/tap
 
 homebrew_cask_appdir: /Applications
 homebrew_cask_apps:
   - anki
+  - ardia
   - bitwarden
-  - brave-browser
   - claude
   - expo-orbit
   - flux-app
@@ -111,6 +112,7 @@ homebrew_cask_apps:
   - keka
   - obsidian
   - orbstack
+  - bbastia/tap/quotabar
   - raycast
   - rectangle
   - visual-studio-code
