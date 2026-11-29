@@ -1,0 +1,10 @@
+---
+# Claude Code via the official native installer (auto-updates itself, no Node
+# dependency). Installs the launcher at ~/.local/bin/claude; make sure
+# ~/.local/bin is on PATH in your shell config.
+# https://code.claude.com/docs/en/setup
+- name: Install Claude Code with the native installer.
+  shell: curl -fsSL https://claude.ai/install.sh | bash
+  args:
+    executable: /bin/bash
+    creates: "{{ ansible_facts.env.HOME }}/.local/bin/claude"

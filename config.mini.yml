@@ -5,6 +5,7 @@ nvm_node_version: "26"
 configure_terminal: false
 configure_osx: true
 configure_agents: true
+install_claude_code: true # Native installer: curl -fsSL https://claude.ai/install.sh | bash
 
 # Set to 'true' to configure the Dock via dockutil.
 configure_dock: true
@@ -138,7 +139,11 @@ gem_packages: []
 # - name: bundler
 #   state: present # present/absent/latest, default: present
 #   version: "~> 1.15.1" # default: N/A
-npm_packages: []
+npm_packages:
+  # Pi coding agent (official: npm install -g --ignore-scripts @earendil-works/pi-coding-agent).
+  # Installed into the nvm-managed Node, not Homebrew, to avoid a brew `node` link conflict.
+  - name: "@earendil-works/pi-coding-agent"
+    ignore_scripts: true
 # - name: webpack
 #   state: present # present/absent/latest, default: present
 #   version: "^2.6" # default: N/A

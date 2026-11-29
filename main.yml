@@ -51,6 +51,10 @@
       when: configure_agents
       tags: ["agents"]
 
+    - import_tasks: tasks/claude-code.yml
+      when: install_claude_code
+      tags: ["claude-code"]
+
     - import_tasks: tasks/sublime-text.yml
       when: configure_sublime
       tags: ["sublime-text"]

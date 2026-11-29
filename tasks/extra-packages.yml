@@ -13,6 +13,7 @@
     state: "{{ item.state | default('present') }}"
     version: "{{ item.version | default(omit) }}"
     global: true
+    ignore_scripts: "{{ item.ignore_scripts | default(omit) }}"
     executable: "{{ item.executable | default(omit) }}"
   loop: "{{ npm_packages }}"
 

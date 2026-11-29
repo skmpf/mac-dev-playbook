@@ -84,6 +84,8 @@ mas_installed_apps: []
 mas_email: "{{ lookup('env', 'MAS_EMAIL') }}"
 mas_password: ""
 
+install_claude_code: false
+
 configure_agents: false
 agents_repo: "https://github.com/USERNAME/agents.git"
 agents_repo_version: "main"
